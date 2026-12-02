@@ -497,7 +497,7 @@
     "id": "35bd51d9713261e6b65118b73fd20221649aaeacd03cf68442c634a21e176a01",
     "origin": "collector",
     "identity_version": "url-v1",
-    "discovered_at": "2026-11-30T19:56:45.257540+00:00"
+    "discovered_at": "2026-12-02T03:55:51.747327+00:00"
   },
   {
     "id": "b44c0d879826b8c3a15a05235debfeb0ccdb81ad70079177d98568c5c1fc4b9b",
@@ -632,5 +632,23 @@
     "origin": "collector",
     "identity_version": "url-v1",
     "discovered_at": "2026-11-29T16:01:47.108822+00:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=2_b1DkMYlRo",
+    "platform": "YouTube",
+    "title": "TRÍADA - Clara - YouTube",
+    "source": "YouTube",
+    "published_at": "",
+    "status": "review",
+    "review_reason": "native_content_author_and_publication_date_required",
+    "discovery_method": "bing_site_search",
+    "matched_queries": [
+      "\"Triada Robotics\""
+    ],
+    "verification_method": "unverified_search_candidate",
+    "id": "cd52986e17edde5eb52a6b90a54e8612ccef08187b05c79f17f1ae082bbcc3e5",
+    "origin": "collector",
+    "identity_version": "url-v1",
+    "discovered_at": "2026-12-02T03:55:49.761378+00:00"
   }
 ]
