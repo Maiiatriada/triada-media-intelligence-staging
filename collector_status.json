@@ -1,5 +1,5 @@
 {
-  "last_run_utc": "2026-12-07T20:36:03.437698+00:00",
+  "last_run_utc": "2026-12-08T19:26:41.028867+00:00",
   "confirmed_total": 47,
   "pending_internal": 39,
   "google_news_added": 1,
@@ -16,44 +16,44 @@
     "not_run": "The connector made no requests in this run."
   },
   "run": {
-    "started_utc": "2026-12-07T20:24:43.906412+00:00",
-    "finished_utc": "2026-12-07T20:36:03.438400+00:00",
-    "duration_seconds": 679.5,
-    "github_run_url": "https://github.com/Maiiatriada/triada-media-intelligence-staging/actions/runs/47911039744"
+    "started_utc": "2026-12-08T19:14:35.737489+00:00",
+    "finished_utc": "2026-12-08T19:26:41.029230+00:00",
+    "duration_seconds": 725.3,
+    "github_run_url": "https://github.com/Maiiatriada/triada-media-intelligence-staging/actions/runs/48139697458"
   },
   "connectors": {
     "google_news": {
       "label": "Google News",
       "status": "ok",
-      "last_attempt_utc": "2026-12-07T20:25:47.937706+00:00",
-      "last_success_utc": "2026-12-07T20:25:47.937706+00:00",
+      "last_attempt_utc": "2026-12-08T19:15:43.378999+00:00",
+      "last_success_utc": "2026-12-08T19:15:43.378999+00:00",
       "consecutive_failures": 0,
       "requests": 42,
       "failed_requests": 0,
-      "items_fetched": 128,
+      "items_fetched": 127,
       "new_confirmed": 1,
       "last_error": null
     },
     "bing": {
       "label": "Bing",
       "status": "ok",
-      "last_attempt_utc": "2026-12-07T20:28:32.165844+00:00",
-      "last_success_utc": "2026-12-07T20:28:32.165844+00:00",
+      "last_attempt_utc": "2026-12-08T19:19:14.136073+00:00",
+      "last_success_utc": "2026-12-08T19:19:14.136073+00:00",
       "consecutive_failures": 0,
       "requests": 4,
       "failed_requests": 0,
-      "items_fetched": 40,
+      "items_fetched": 32,
       "new_confirmed": 0,
       "last_error": null
     },
     "gdelt": {
       "label": "GDELT",
-      "status": "partial",
-      "last_attempt_utc": "2026-12-07T20:28:06.950426+00:00",
+      "status": "error",
+      "last_attempt_utc": "2026-12-08T19:18:34.675401+00:00",
       "last_success_utc": "2026-12-07T20:28:06.950426+00:00",
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "requests": 3,
-      "failed_requests": 1,
+      "failed_requests": 3,
       "items_fetched": 0,
       "new_confirmed": 0,
       "last_error": "HTTPError: HTTP Error 429: Too Many Requests"
@@ -61,12 +61,12 @@
     "publisher_rss": {
       "label": "Publisher RSS",
       "status": "ok",
-      "last_attempt_utc": "2026-12-07T20:26:37.279563+00:00",
-      "last_success_utc": "2026-12-07T20:26:37.279563+00:00",
+      "last_attempt_utc": "2026-12-08T19:16:37.056500+00:00",
+      "last_success_utc": "2026-12-08T19:16:37.056500+00:00",
       "consecutive_failures": 0,
       "requests": 8,
       "failed_requests": 0,
-      "items_fetched": 550,
+      "items_fetched": 603,
       "new_confirmed": 1,
       "last_error": null,
       "feeds": [
@@ -115,7 +115,7 @@
         {
           "name": "РБК-Україна",
           "status": "ok",
-          "items_fetched": 407,
+          "items_fetched": 460,
           "new_confirmed": 0,
           "last_error": null
         },
@@ -147,7 +147,7 @@
     "publisher_unavailable": 1,
     "mention_absent": 0,
     "confirmed": 1,
-    "already_known": 126
+    "already_known": 125
   },
   "channel_monitoring": {
     "scope": "public indexed posts only; no private posts or complete social coverage",
@@ -167,7 +167,7 @@
             "query": "\"Triada Robotics\" site:facebook.com",
             "results": 10,
             "matching_post_links": 0,
-            "out_of_scope_results": 10,
+            "out_of_scope_results": 9,
             "status": "ok"
           },
           {
@@ -188,7 +188,7 @@
             "query": "\"Триада Роботикс\" site:facebook.com",
             "results": 10,
             "matching_post_links": 0,
-            "out_of_scope_results": 10,
+            "out_of_scope_results": 1,
             "status": "ok"
           },
           {
@@ -206,7 +206,7 @@
             "status": "ok"
           }
         ],
-        "query_scope_violations": 60,
+        "query_scope_violations": 50,
         "status": "partial"
       },
       "Instagram": {
@@ -250,7 +250,7 @@
           },
           {
             "query": "\"Artem Veselov\" site:instagram.com",
-            "results": 9,
+            "results": 10,
             "matching_post_links": 0,
             "out_of_scope_results": 9,
             "status": "ok"
@@ -281,7 +281,7 @@
             "query": "\"Triada Robotics\" site:x.com",
             "results": 10,
             "matching_post_links": 0,
-            "out_of_scope_results": 10,
+            "out_of_scope_results": 9,
             "status": "ok"
           },
           {
@@ -349,9 +349,9 @@
           },
           {
             "query": "\"Artem Veselov\" site:twitter.com",
-            "results": 1,
+            "results": 10,
             "matching_post_links": 0,
-            "out_of_scope_results": 1,
+            "out_of_scope_results": 10,
             "status": "ok"
           },
           {
@@ -362,7 +362,7 @@
             "status": "ok"
           }
         ],
-        "query_scope_violations": 111,
+        "query_scope_violations": 119,
         "status": "partial"
       },
       "YouTube": {
@@ -401,7 +401,7 @@
             "query": "\"Триада Роботикс\" site:youtube.com",
             "results": 10,
             "matching_post_links": 0,
-            "out_of_scope_results": 10,
+            "out_of_scope_results": 9,
             "status": "ok"
           },
           {
@@ -419,7 +419,7 @@
             "status": "ok"
           }
         ],
-        "query_scope_violations": 60,
+        "query_scope_violations": 59,
         "status": "partial"
       },
       "LinkedIn": {
@@ -449,16 +449,16 @@
           },
           {
             "query": "\"Тріада Роботікс\" site:linkedin.com",
-            "results": 10,
+            "results": 8,
             "matching_post_links": 0,
-            "out_of_scope_results": 10,
+            "out_of_scope_results": 8,
             "status": "ok"
           },
           {
             "query": "\"Триада Роботикс\" site:linkedin.com",
-            "results": 10,
+            "results": 2,
             "matching_post_links": 0,
-            "out_of_scope_results": 10,
+            "out_of_scope_results": 2,
             "status": "ok"
           },
           {
@@ -470,13 +470,13 @@
           },
           {
             "query": "\"Артем Веселов\" site:linkedin.com",
-            "results": 10,
+            "results": 9,
             "matching_post_links": 0,
-            "out_of_scope_results": 10,
+            "out_of_scope_results": 9,
             "status": "ok"
           }
         ],
-        "query_scope_violations": 60,
+        "query_scope_violations": 49,
         "status": "partial"
       },
       "Telegram": {
@@ -560,7 +560,7 @@
       "scope": "allowlisted public web previews only; text captions, bounded pagination",
       "requests": 350,
       "errors": 8,
-      "posts_read": 1161,
+      "posts_read": 1167,
       "confirmed": 0,
       "already_known": 0,
       "excluded_private_links": 1,
@@ -571,10 +571,10 @@
         "ShrikeNews": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 27,
+          "posts_read": 25,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -610,13 +610,13 @@
         "captain_parker": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 22,
+          "posts_read": 19,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
-          "media_without_text": 2,
+          "media_without_text": 0,
           "keyword_search": {
             "triada": {
               "status": "ok",
@@ -652,7 +652,7 @@
           "posts_read": 21,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -733,13 +733,13 @@
         "podsluhanopechenegi": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 21,
+          "posts_read": 22,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
-          "media_without_text": 4,
+          "media_without_text": 2,
           "keyword_search": {
             "triada": {
               "status": "ok",
@@ -772,10 +772,10 @@
         "kharkiv1794": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 15,
+          "posts_read": 21,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -811,13 +811,13 @@
         "huyovy_kharkiv": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 25,
+          "posts_read": 21,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
-          "media_without_text": 1,
+          "media_without_text": 0,
           "keyword_search": {
             "triada": {
               "status": "ok",
@@ -850,10 +850,10 @@
         "tgp_news": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 27,
+          "posts_read": 28,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -892,10 +892,10 @@
         "ww3media": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 21,
+          "posts_read": 20,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -931,13 +931,13 @@
         "nexta_live": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 28,
+          "posts_read": 29,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
-          "media_without_text": 1,
+          "media_without_text": 0,
           "keyword_search": {
             "triada": {
               "status": "ok",
@@ -970,10 +970,10 @@
         "couch_iu": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 28,
+          "posts_read": 29,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1009,10 +1009,10 @@
         "RVvoenkor": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 34,
+          "posts_read": 31,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1051,10 +1051,10 @@
         "spalahUKR": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 21,
+          "posts_read": 23,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1090,13 +1090,13 @@
         "uutishuone": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 23,
+          "posts_read": 20,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
-          "media_without_text": 0,
+          "media_without_text": 2,
           "keyword_search": {
             "triada": {
               "status": "ok",
@@ -1132,10 +1132,10 @@
         "Halyavshik_Stream": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 30,
+          "posts_read": 32,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1174,7 +1174,7 @@
           "posts_read": 28,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1219,7 +1219,7 @@
           "posts_read": 21,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1261,10 +1261,10 @@
         "xronikabpla": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 23,
+          "posts_read": 20,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1303,10 +1303,10 @@
           "posts_read": 24,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
-          "media_without_text": 1,
+          "media_without_text": 0,
           "keyword_search": {
             "triada": {
               "status": "ok",
@@ -1339,10 +1339,10 @@
         "milinfolive": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 29,
+          "posts_read": 32,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1381,7 +1381,7 @@
           "posts_read": 30,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1420,10 +1420,10 @@
         "poluavtobia": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 58,
+          "posts_read": 61,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1462,7 +1462,7 @@
           "posts_read": 26,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1504,7 +1504,7 @@
           "posts_read": 25,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1540,10 +1540,10 @@
         "swodki": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 44,
+          "posts_read": 37,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 1,
@@ -1579,10 +1579,10 @@
         "novosti_n": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 17,
+          "posts_read": 23,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1618,10 +1618,10 @@
         "glavrednet": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 23,
+          "posts_read": 22,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1660,13 +1660,13 @@
         "sofia_smirnov74": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 23,
+          "posts_read": 21,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
-          "media_without_text": 3,
+          "media_without_text": 2,
           "keyword_search": {
             "triada": {
               "status": "ok",
@@ -1702,10 +1702,10 @@
         "Slavyangrad": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 11,
+          "posts_read": 20,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1747,7 +1747,7 @@
           "posts_read": 39,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1783,10 +1783,10 @@
         "TheRealPolitick": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 15,
+          "posts_read": 20,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1822,13 +1822,13 @@
         "Bratchuk_Sergey": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 28,
+          "posts_read": 29,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
-          "media_without_text": 0,
+          "media_without_text": 1,
           "keyword_search": {
             "triada": {
               "status": "ok",
@@ -1864,7 +1864,7 @@
           "posts_read": 20,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1903,10 +1903,10 @@
         "verysexydasha": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 20,
+          "posts_read": 19,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -1942,10 +1942,10 @@
         "P_raetorio": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 14,
+          "posts_read": 16,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 1,
@@ -1984,10 +1984,10 @@
         "brov_today": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 18,
+          "posts_read": 21,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -2023,10 +2023,10 @@
         "RBC_ua_news": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 29,
+          "posts_read": 26,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -2062,10 +2062,10 @@
         "mundomultipolarZOV": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 31,
+          "posts_read": 37,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -2104,10 +2104,10 @@
         "ucrop10": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 26,
+          "posts_read": 25,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 1,
@@ -2143,10 +2143,10 @@
         "ucraniando": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 38,
+          "posts_read": 35,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -2182,10 +2182,10 @@
         "truthwarfreedom": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 18,
+          "posts_read": 20,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -2224,7 +2224,7 @@
           "posts_read": 2,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -2260,10 +2260,10 @@
         "atodapotencia": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 31,
+          "posts_read": 27,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -2302,7 +2302,7 @@
           "posts_read": 0,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -2342,10 +2342,10 @@
         "WAR_ROOM_NEWS": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 12,
+          "posts_read": 13,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -2384,10 +2384,10 @@
         "MaxOsintIntel": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 21,
+          "posts_read": 18,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -2426,7 +2426,7 @@
           "posts_read": 21,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -2465,10 +2465,10 @@
         "kvadrat_ua": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 22,
+          "posts_read": 15,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
           "media_without_text": 0,
@@ -2507,10 +2507,10 @@
           "posts_read": 20,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
-          "media_without_text": 2,
+          "media_without_text": 0,
           "keyword_search": {
             "triada": {
               "status": "ok",
@@ -2546,13 +2546,13 @@
         "the_Right_People": {
           "status": "ok",
           "pages": 7,
-          "posts_read": 11,
+          "posts_read": 13,
           "confirmed": 0,
           "already_known": 0,
-          "since": "2026-12-04T16:08:43.045255+00:00",
+          "since": "2026-12-05T20:29:30.440019+00:00",
           "limit_reached": false,
           "invalid_posts": 0,
-          "media_without_text": 0,
+          "media_without_text": 1,
           "keyword_search": {
             "triada": {
               "status": "ok",
