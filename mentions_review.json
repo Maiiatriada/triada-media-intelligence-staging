@@ -1,5 +1,18 @@
 [
   {
+    "id": "e71906a08c67e6e53f6fe4e0808ba1c3285d85253eb17ffe66ab28d8802554d5",
+    "title": "Lucky Monster від PG Robotics: можливості ударного квадрокоптера - proit.com.ua",
+    "source": "proit.com.ua",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LUVJ0YUJBeGlTNnRhS2VFa3lCZFB5RF9HWDZRUGVGYzFQdnowcFQzUERybGxWdG1wbHQ0WjJoQzZyOGV4bFJpM2U2eTBhckNhLXB2UzF2OGdfeFJlcnFxN1JHSHJDcE52Ri0zWWVwSmJYN19iSmRsOGF3?oc=5",
+    "published_at": "2026-12-10T06:01:46+00:00",
+    "keyword": "\"Triada Robotics\"",
+    "matched_queries": [
+      "\"Triada Robotics\""
+    ],
+    "status": "review",
+    "platform": "Media"
+  },
+  {
     "id": "3417be1c7de635b65403e09d5a218e3fc66f6e66acc10667cb0515a9db341267",
     "title": "Jamming that even satellites can hear - Мілітарний",
     "source": "Мілітарний",
@@ -650,5 +663,59 @@
     "origin": "collector",
     "identity_version": "url-v1",
     "discovered_at": "2026-12-02T03:55:49.761378+00:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=4wrNFDxCRzU",
+    "platform": "YouTube",
+    "title": "don mclean - vincent - YouTube",
+    "source": "YouTube",
+    "published_at": "",
+    "status": "review",
+    "review_reason": "native_content_author_and_publication_date_required",
+    "discovery_method": "bing_site_search",
+    "matched_queries": [
+      "\"TriadaRobotics\""
+    ],
+    "verification_method": "unverified_search_candidate",
+    "id": "aeec5fba941fbabcbb237f2f84e4579ca1eb54a4f65abd3c42974d4125c95780",
+    "origin": "collector",
+    "identity_version": "url-v1",
+    "discovered_at": "2026-12-10T23:47:23.965304+00:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=oxHnRfhDmrk",
+    "platform": "YouTube",
+    "title": "Don McLean - Vincent ( Starry, Starry Night) With Lyrics",
+    "source": "YouTube",
+    "published_at": "",
+    "status": "review",
+    "review_reason": "native_content_author_and_publication_date_required",
+    "discovery_method": "bing_site_search",
+    "matched_queries": [
+      "\"TriadaRobotics\""
+    ],
+    "verification_method": "unverified_search_candidate",
+    "id": "63a4c43cfe32734c7e3db63f8275bab9daa778f47e12cc5971fd3979e9b22e29",
+    "origin": "collector",
+    "identity_version": "url-v1",
+    "discovered_at": "2026-12-10T23:47:24.618762+00:00"
+  },
+  {
+    "url": "https://music.youtube.com/watch?v=oxHnRfhDmrk",
+    "platform": "YouTube",
+    "title": "Don McLean - Vincent ( Starry, Starry Night) With Lyrics",
+    "source": "YouTube",
+    "published_at": "",
+    "status": "review",
+    "review_reason": "native_content_author_and_publication_date_required",
+    "discovery_method": "bing_site_search",
+    "matched_queries": [
+      "\"TriadaRobotics\""
+    ],
+    "verification_method": "unverified_search_candidate",
+    "id": "6074131e5db576c300b1cb8e620f4ffb6ab47e6fb308bce0bc1001492f98660f",
+    "origin": "collector",
+    "identity_version": "url-v1",
+    "discovered_at": "2026-12-10T23:47:24.811223+00:00"
   }
 ]
