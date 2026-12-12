@@ -203,6 +203,33 @@
     },
     {
       "type": "possible_duplicate",
+      "link": "news.google.com/rss/articles/CBMimAFBVV95cUxQRk9XWmF1dmJhT3RpTmdZSkpfbEcyM0xpczNtOHlQR3JnQ0NRaTVBZlJ3OXd5Y0NnZC0tMXNWVDNXekVwVXRnM1RDbk14TzBKck14YXBxczVjVEZJTGMybTZKNWJrdDlqSmJYbTU0UkEtZFhiUzU0S2VUSUtCUGFka3FyYUhYbzVMNmZvUGtsa1hFWFprSlk1OA",
+      "action": "review by a person: the new record is shown; it may be the same story as the curated record(s) from the same source on the same day",
+      "records": [
+        {
+          "id": "1328d343a7251e89b9e63da91b4d46ff75a46f05f1461ab110e54dc2263d3895",
+          "title": "Bravo: український дрон на 2000 км від Triada Robotics - Новини Донбасу",
+          "source": "Новини Донбасу",
+          "platform": "Media",
+          "published_at": "2026-06-30T07:00:00+00:00",
+          "where": "mentions_public.json",
+          "curated": false,
+          "excluded_by": null
+        },
+        {
+          "id": "auto-582a89d194935089",
+          "title": "Bravo: украинский дрон с дальностью полета 2000 км от Triada Robotics - Новини Донбасу",
+          "source": "Новини Донбасу",
+          "platform": "Media",
+          "published_at": "2026-06-30T07:00:00+00:00",
+          "where": "data/mentions_curated.json",
+          "curated": true,
+          "excluded_by": null
+        }
+      ]
+    },
+    {
+      "type": "possible_duplicate",
       "link": "news.google.com/rss/articles/CBMitwFBVV95cUxPNnRRMlBBZ1JhNV9kZlBsMGxBaFVJQUpjTlptaE9MNDl1emYxMXZQZV9QN1lpaXdnTThkT1BxSjdlRGtQdFVSZVNGbGo1dUlBdlRKY242YVZUak1fTG45cDUtSk5HLXNZSFdUVFJBVjVFNHQtUHpqWDZxa0U5bDJkNzYxTFM1Z3RyVE1Dak9uMjd1b1dKWlF2cml6QnB5TXN4Uk90ekkyRHV4MXVEQndiYVpsdzNOaEk",
       "action": "review by a person: the new record is shown; it may be the same story as the curated record(s) from the same source on the same day",
       "records": [
