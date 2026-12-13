@@ -1,18 +1,5 @@
 [
   {
-    "id": "e71906a08c67e6e53f6fe4e0808ba1c3285d85253eb17ffe66ab28d8802554d5",
-    "title": "Lucky Monster від PG Robotics: можливості ударного квадрокоптера - proit.com.ua",
-    "source": "proit.com.ua",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LUVJ0YUJBeGlTNnRhS2VFa3lCZFB5RF9HWDZRUGVGYzFQdnowcFQzUERybGxWdG1wbHQ0WjJoQzZyOGV4bFJpM2U2eTBhckNhLXB2UzF2OGdfeFJlcnFxN1JHSHJDcE52Ri0zWWVwSmJYN19iSmRsOGF3?oc=5",
-    "published_at": "2026-12-10T06:01:46+00:00",
-    "keyword": "\"Triada Robotics\"",
-    "matched_queries": [
-      "\"Triada Robotics\""
-    ],
-    "status": "review",
-    "platform": "Media"
-  },
-  {
     "id": "3417be1c7de635b65403e09d5a218e3fc66f6e66acc10667cb0515a9db341267",
     "title": "Jamming that even satellites can hear - Мілітарний",
     "source": "Мілітарний",
@@ -229,7 +216,8 @@
     "matched_queries": [
       "\"Artem Veselov\"",
       "\"Artem Veselov\" \"drone\"",
-      "\"Triada Robotics\""
+      "\"Triada Robotics\"",
+      "\"Veselov\" \"Triada Robotics\""
     ],
     "platform": "Media"
   },
@@ -285,6 +273,7 @@
     "matched_queries": [
       "\"BRAVO\" \"Triada Robotics\"",
       "\"TRIADA ROBOTICS\" BRAVO",
+      "\"Triada Robotics\"",
       "\"Triada\" \"BRAVO\""
     ],
     "status": "review",
