@@ -137,9 +137,9 @@
       "CEO"
     ],
     "products": [],
-    "matched_text": "llistic Missile Production Urich October 23, 2026 19:46 Cheap Is Not a Strategy Artem Veselov October 21, 2026 19:38 Starlink Goes Passwordless: How Passkeys Work Volodymyr Stepanets October 21, 2026 19:19 How Can",
-    "status": "review",
-    "verification_method": "sidebar_match_rejected",
+    "matched_text": "listic Missile Production Urich Drones 21 October 19:38 Cheap Is Not a Strategy Artem Veselov World 26 October 20:41 Iran, Saudi Arabia, Turkey, and Pakistan Agree to Further Talks Urich Aviation and Space 31 Octo",
+    "status": "relevant",
+    "verification_method": "article_body",
     "platform": "Media",
     "review_reason": "publisher_sidebar_only"
   },
@@ -551,11 +551,15 @@
     "matched_queries": [
       "\"Artem Veselov\" \"drone\""
     ],
-    "status": "review",
+    "status": "relevant",
     "platform": "Media",
     "categories": [
       "CEO"
-    ]
+    ],
+    "products": [],
+    "matched_text": "epka Drones 25 August 22:03 Drone Swarms: Where Tactics End and Strategy Begins Artem Veselov Defence Tech and Industry 4 September 20:49 EW vs Starlink: What Actually Works? Volodymyr Stepanets Drones 17 Septembe",
+    "verification_method": "article_body",
+    "direct_url": "https://militarnyi.com/en/blogs/iran-strikes-u-s-bases-in-the-region-in-new-escalation-cycle/"
   },
   {
     "id": "hist-13-ity7489669617783832576xxx",
@@ -645,11 +649,15 @@
     "matched_queries": [
       "\"Artem Veselov\" \"drone\""
     ],
-    "status": "review",
+    "status": "relevant",
     "platform": "Media",
     "categories": [
       "CEO"
-    ]
+    ],
+    "products": [],
+    "matched_text": "also Drones 25 August 22:03 Drone Swarms: Where Tactics End and Strategy Begins Artem Veselov World 23 August 14:09 Hormuz Traffic Surges Nearly 400% as Iran’s Control Weakens Urich World 2 September 11:44 Iran St",
+    "verification_method": "article_body",
+    "direct_url": "https://militarnyi.com/en/blogs/nb8-in-a-week-billion-dollar-deals-in-kyiv-an-alarming-signal-from-moscow-and-air-defense-systems-near-vilnius/"
   },
   {
     "id": "auto-0cb5c327f639b8cd",
