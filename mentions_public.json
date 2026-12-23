@@ -1,5 +1,30 @@
 [
   {
+    "id": "9cffe405c0258e060d999c1f1c26d46be5af45674e11b8c83f78974fdd6afdae",
+    "title": "50 км дальності та ШІ за 1200 м: що вміє новий дрон Lucky Monster - ITC.ua",
+    "source": "ITC.ua",
+    "url": "https://itc.ua/ua/novini/50-km-dalnosti-ta-shi-za-1200-m-shho-vmiye-novyj-dron-lucky-monster/",
+    "published_at": "2026-12-10T08:00:00+00:00",
+    "keyword": "\"Triada Robotics\"",
+    "matched_queries": [
+      "\"BRAVO\" \"Triada Robotics\"",
+      "\"TRIADA ROBOTICS\" BRAVO",
+      "\"Triada Robotics\""
+    ],
+    "direct_url": "https://itc.ua/ua/novini/50-km-dalnosti-ta-shi-za-1200-m-shho-vmiye-novyj-dron-lucky-monster/",
+    "categories": [
+      "Company",
+      "Products"
+    ],
+    "products": [
+      "BRAVO"
+    ],
+    "matched_text": "телект дедалі частіше з’являється і в ударних дронах, які летять набагато далі: Triada Robotics, наприклад, показала  діпстрайк Bravo, ШІ якого вчиться з кожним польотом . Хочеш знати більше, ніж ChatGPT 5? Підписуй",
+    "status": "relevant",
+    "verification_method": "article_body",
+    "platform": "Media"
+  },
+  {
     "id": "e71906a08c67e6e53f6fe4e0808ba1c3285d85253eb17ffe66ab28d8802554d5",
     "title": "Lucky Monster від PG Robotics: можливості ударного квадрокоптера - proit.com.ua",
     "source": "proit.com.ua",
