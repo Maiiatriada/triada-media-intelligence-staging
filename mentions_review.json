@@ -692,5 +692,41 @@
     "origin": "collector",
     "identity_version": "url-v1",
     "discovered_at": "2026-12-12T00:07:50.083682+00:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=O9DIO9OHS9A",
+    "platform": "YouTube",
+    "title": "Tríada (Saison 1 Teaser) | Bande-Annonce en Français | Netflix",
+    "source": "YouTube",
+    "published_at": "",
+    "status": "review",
+    "review_reason": "native_content_author_and_publication_date_required",
+    "discovery_method": "bing_site_search",
+    "matched_queries": [
+      "\"Triada Robotics\""
+    ],
+    "verification_method": "unverified_search_candidate",
+    "id": "01332e29b43fabbf25984334968a980a822564ecbc0f6e4a246dd2f9fe1e5498",
+    "origin": "collector",
+    "identity_version": "url-v1",
+    "discovered_at": "2026-12-24T14:39:37.441458+00:00"
+  },
+  {
+    "url": "https://www.youtube.com/watch?v=8BrfwBdmmig",
+    "platform": "YouTube",
+    "title": "TRIADA Bande Annonce VF (Netflix 2023) Maite Perroni",
+    "source": "YouTube",
+    "published_at": "",
+    "status": "review",
+    "review_reason": "native_content_author_and_publication_date_required",
+    "discovery_method": "bing_site_search",
+    "matched_queries": [
+      "\"Triada Robotics\""
+    ],
+    "verification_method": "unverified_search_candidate",
+    "id": "58714b2fe351558613920e3849c57e39a246f75db11c4ebd9a5caa3675dce0fc",
+    "origin": "collector",
+    "identity_version": "url-v1",
+    "discovered_at": "2026-12-24T14:39:37.976894+00:00"
   }
 ]

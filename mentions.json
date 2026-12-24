@@ -755,7 +755,9 @@
     "keyword": "\"Artem Veselov\"",
     "status": "relevant",
     "matched_queries": [
-      "\"Artem Veselov\""
+      "\"Artem Veselov\"",
+      "\"Triada Robotics\"",
+      "\"Veselov\" \"Triada Robotics\""
     ],
     "platform": "Media",
     "categories": [
