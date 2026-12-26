@@ -2927,6 +2927,29 @@
     }
   },
   {
+    "url": "https://www.youtube.com/watch?v=IuV-G_olSp0",
+    "title": "New Ukrainian \"Bravo\" Long-Range Jet Drone Likely Spotted in Deep-Strike Attack on Russian Territory",
+    "source": "Haris Times",
+    "author_url": "https://www.youtube.com/channel/UCoLVwmVuIv3vuaB2fQ6mjJA",
+    "platform": "YouTube",
+    "published_at": "2026-08-04T00:07:08+00:00",
+    "status": "relevant",
+    "date_source": "youtube_api",
+    "verification_method": "youtube_api_title_description",
+    "categories": [
+      "Company",
+      "Products"
+    ],
+    "products": [
+      "BRAVO"
+    ],
+    "matched_text": "ritory have likely featured the \"Bravo\" jet-powered kamikaze drone developed by Triada Robotics. Equipped with a turbojet engine, the platform matches specifications for long-range missions, delivering a 100–200 kg",
+    "id": "47e4b245bcd4d40b887ba537a7a32921315fbda4a64cedf86457742f50938fbc",
+    "origin": "collector",
+    "identity_version": "url-v1",
+    "discovered_at": "2026-12-26T14:06:25.606400+00:00"
+  },
+  {
     "id": "2568103afc4818f1c73d42bd27aec62e9df970717ef17bf1a2ff1a79a451aca6",
     "url": "https://x.com/S8gy2AEgVRHyS2Q/status/2084686394489024652",
     "source": "миллиард казахстанцев",
