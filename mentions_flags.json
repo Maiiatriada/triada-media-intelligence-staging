@@ -230,6 +230,33 @@
     },
     {
       "type": "possible_duplicate",
+      "link": "news.google.com/rss/articles/CBMirAFBVV95cUxNWHh5cUl1N0NkV3BRWW1STjVkWXpvaHlub2FZRmRVTlYtLXNLaHgzRjFpYzdRaklkRHdfMGpwb3ptV1dFOGM0OHF2RW9WSkpHWE5LMlJBUThISW5saERRTEV4UG5vN1NId3FaYUE0amdaUWJESjNpSDUteFdPOHV1QUpRUnFKTG5fS2JRWDlnMmY0b052ak14TktYS1Q0RHUwckFKcDZkVGdOS19s0gGyAUFVX3lxTE83R2FmVFF4eXNEblBTLWlrU18tNzZMMEh4eFBPeUNLZTk1dFhKMURsOXlSYUJ0MjdwNHpQUnJjTDdiT21mdTFmcS1RNHNwaTRqaVBBb0hSOHNQY3h0dEZac1h1SVdUMVU0bDJpb1hyR1M2OG5MY3M5cjhpWk1uTjcyV1poZnlWQ0VWVjQ3dFFtX1ZPVTI3NzBVUWJMOHpYMDRxRGNXR3FxbENrSmdpdE1BOUE",
+      "action": "review by a person: the new record is shown; it may be the same story as the curated record(s) from the same source on the same day",
+      "records": [
+        {
+          "id": "fd6bcbb81a3e3ecb42c24d808ad4b83b3dbd7877b39dd2950bf5ffb8b9946139",
+          "title": "В Україні готують до випробувань новий реактивний безпілотник, здатний долати до 2000 км - Головне в Україні",
+          "source": "Головне в Україні",
+          "platform": "Media",
+          "published_at": "2026-06-23T07:00:00+00:00",
+          "where": "mentions_public.json",
+          "curated": false,
+          "excluded_by": null
+        },
+        {
+          "id": "hist-44-ykzdatnyjdolatydo2000km",
+          "title": "Bravo jet-powered drone testing",
+          "source": "Головне в Україні",
+          "platform": "Media",
+          "published_at": "2026-06-23T12:00:00+00:00",
+          "where": "data/mentions_curated.json",
+          "curated": true,
+          "excluded_by": null
+        }
+      ]
+    },
+    {
+      "type": "possible_duplicate",
       "link": "news.google.com/rss/articles/CBMitwFBVV95cUxPNnRRMlBBZ1JhNV9kZlBsMGxBaFVJQUpjTlptaE9MNDl1emYxMXZQZV9QN1lpaXdnTThkT1BxSjdlRGtQdFVSZVNGbGo1dUlBdlRKY242YVZUak1fTG45cDUtSk5HLXNZSFdUVFJBVjVFNHQtUHpqWDZxa0U5bDJkNzYxTFM1Z3RyVE1Dak9uMjd1b1dKWlF2cml6QnB5TXN4Uk90ekkyRHV4MXVEQndiYVpsdzNOaEk",
       "action": "review by a person: the new record is shown; it may be the same story as the curated record(s) from the same source on the same day",
       "records": [

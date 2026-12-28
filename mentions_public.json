@@ -91,6 +91,7 @@
     "published_at": "2026-10-29T04:31:44+00:00",
     "keyword": "\"Veselov\" \"Triada Robotics\"",
     "matched_queries": [
+      "\"Artem Veselov\" \"drone\"",
       "\"Veselov\" \"Triada Robotics\""
     ],
     "status": "review",
@@ -9056,6 +9057,28 @@
       "company": true,
       "ceo": false
     }
+  },
+  {
+    "id": "fd6bcbb81a3e3ecb42c24d808ad4b83b3dbd7877b39dd2950bf5ffb8b9946139",
+    "title": "В Україні готують до випробувань новий реактивний безпілотник, здатний долати до 2000 км - Головне в Україні",
+    "source": "Головне в Україні",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWHh5cUl1N0NkV3BRWW1STjVkWXpvaHlub2FZRmRVTlYtLXNLaHgzRjFpYzdRaklkRHdfMGpwb3ptV1dFOGM0OHF2RW9WSkpHWE5LMlJBUThISW5saERRTEV4UG5vN1NId3FaYUE0amdaUWJESjNpSDUteFdPOHV1QUpRUnFKTG5fS2JRWDlnMmY0b052ak14TktYS1Q0RHUwckFKcDZkVGdOS19s0gGyAUFVX3lxTE83R2FmVFF4eXNEblBTLWlrU18tNzZMMEh4eFBPeUNLZTk1dFhKMURsOXlSYUJ0MjdwNHpQUnJjTDdiT21mdTFmcS1RNHNwaTRqaVBBb0hSOHNQY3h0dEZac1h1SVdUMVU0bDJpb1hyR1M2OG5MY3M5cjhpWk1uTjcyV1poZnlWQ0VWVjQ3dFFtX1ZPVTI3NzBVUWJMOHpYMDRxRGNXR3FxbENrSmdpdE1BOUE?oc=5",
+    "published_at": "2026-06-23T07:00:00+00:00",
+    "keyword": "\"Triada Robotics\"",
+    "matched_queries": [
+      "\"BRAVO\" \"Triada Robotics\"",
+      "\"KILO\" \"Triada Robotics\"",
+      "\"TRIADA ROBOTICS\" BRAVO",
+      "\"TRIADA ROBOTICS\" KILO",
+      "\"Triada Robotics\"",
+      "\"Triada\" \"BRAVO\"",
+      "\"Triada\" \"KILO\""
+    ],
+    "status": "review",
+    "categories": [
+      "Company"
+    ],
+    "platform": "Media"
   },
   {
     "id": "manual-2-20260610",
